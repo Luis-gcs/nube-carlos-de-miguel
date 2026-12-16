@@ -1,0 +1,219 @@
+{
+  "main": {
+    "id": "abcb8cfdd182ad01",
+    "type": "split",
+    "children": [
+      {
+        "id": "f8e6d48aa0ff98e5",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "0d8d84542077c5be",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Vista gráfica"
+            }
+          },
+          {
+            "id": "4ddf70ba62fa9a49",
+            "type": "leaf",
+            "state": {
+              "type": "release-notes",
+              "state": {
+                "currentVersion": "1.15.1"
+              },
+              "icon": "lucide-book-up",
+              "title": "Registro de cambios 1.15.1"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "6dfe487a79d06061",
+    "type": "split",
+    "children": [
+      {
+        "id": "1a26cc3900bb171f",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "53e989426e9ccd19",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "byModifiedTimeReverse",
+                "autoReveal": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Explorador de archivos"
+            }
+          },
+          {
+            "id": "b508304069ee819b",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Buscar"
+            }
+          },
+          {
+            "id": "554d85ab84fdccaf",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Marcadores"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "e22e6dc93c16c7c3",
+    "type": "split",
+    "children": [
+      {
+        "id": "d19ef4c74a05ac7a",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "2624a7ad127cf39c",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Enlaces entrantes"
+            }
+          },
+          {
+            "id": "80f3b40aabd83342",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Enlaces salientes"
+            }
+          },
+          {
+            "id": "08f676fd7c508915",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Etiquetas"
+            }
+          },
+          {
+            "id": "c59776ed5ace832a",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Esquema"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Abrir selector rápido": false,
+      "graph:Abrir vista gráfica": false,
+      "canvas:Crear nuevo lienzo": false,
+      "daily-notes:Abrir la nota de hoy": false,
+      "templates:Insertar plantilla": false,
+      "command-palette:Abrir paleta de comandos": false,
+      "bases:Crear nueva base": false
+    }
+  },
+  "active": "53e989426e9ccd19",
+  "lastOpenFiles": [
+    "CDM_NubeDeConexiones_Drive/NUBE DE CONEXIONES CARLOS DE MIGUEL - copia/Vicente Temes.md",
+    "CDM_NubeDeConexiones_Drive/NUBE DE CONEXIONES CARLOS DE MIGUEL - copia/Roberto Kramreiter.md",
+    "CDM_NubeDeConexiones_Drive/NUBE DE CONEXIONES CARLOS DE MIGUEL - copia/Letizia Ponti.md",
+    "CDM_NubeDeConexiones_Drive/NUBE DE CONEXIONES CARLOS DE MIGUEL - copia/Julián Peña.md",
+    "CDM_NubeDeConexiones_Drive/NUBE DE CONEXIONES CARLOS DE MIGUEL - copia/Julio Lafuente.md",
+    "CDM_NubeDeConexiones_Drive/NUBE DE CONEXIONES CARLOS DE MIGUEL - copia/Julio Cano Lasso.md",
+    "CDM_NubeDeConexiones_Drive/NUBE DE CONEXIONES CARLOS DE MIGUEL - copia/Juan José Morales.md",
+    "CDM_NubeDeConexiones_Drive/NUBE DE CONEXIONES CARLOS DE MIGUEL - copia/Juan Daniel Fullaondo.md",
+    "CDM_NubeDeConexiones_Drive/NUBE DE CONEXIONES CARLOS DE MIGUEL - copia/Juan Antonio Ridruejo.md",
+    "CDM_NubeDeConexiones_Drive/NUBE DE CONEXIONES CARLOS DE MIGUEL - copia/José Mª Montejo.md",
+    "CDM_NubeDeConexiones_Drive/NUBE DE CONEXIONES CARLOS DE MIGUEL - copia/José Luis Romany.md",
+    "CDM_NubeDeConexiones_Drive/NUBE DE CONEXIONES CARLOS DE MIGUEL - copia/José Luis Pico.md",
+    "CDM_NubeDeConexiones_Drive/NUBE DE CONEXIONES CARLOS DE MIGUEL - copia/José Luis Picardo.md",
+    "CDM_NubeDeConexiones_Drive/NUBE DE CONEXIONES CARLOS DE MIGUEL - copia/Joaquín Vaquero Turcios.md",
+    "CDM_NubeDeConexiones_Drive/NUBE DE CONEXIONES CARLOS DE MIGUEL - copia/Javier Lahuerta.md",
+    "CDM_NubeDeConexiones_Drive/NUBE DE CONEXIONES CARLOS DE MIGUEL - copia/Javier Carvajal.md",
+    "CDM_NubeDeConexiones_Drive/NUBE DE CONEXIONES CARLOS DE MIGUEL - copia/Ignacio A. Ramos.md",
+    "CDM_NubeDeConexiones_Drive/NUBE DE CONEXIONES CARLOS DE MIGUEL - copia/Germán Castro.md",
+    "CDM_NubeDeConexiones_Drive/NUBE DE CONEXIONES CARLOS DE MIGUEL - copia/Francisco Sáenz de Oiza.md",
+    "CDM_NubeDeConexiones_Drive/NUBE DE CONEXIONES CARLOS DE MIGUEL - copia/Francisco Gómez.md",
+    "CDM_NubeDeConexiones_Drive/NUBE DE CONEXIONES CARLOS DE MIGUEL - copia/Francisco F. Longoria.md",
+    "CDM_NubeDeConexiones_Drive/NUBE DE CONEXIONES CARLOS DE MIGUEL - copia/Francisco de Inza.md",
+    "CDM_NubeDeConexiones_Drive/NUBE DE CONEXIONES CARLOS DE MIGUEL - copia/Fernando Cavestany.md",
+    "CDM_NubeDeConexiones_Drive/NUBE DE CONEXIONES CARLOS DE MIGUEL - copia/Enrique Colás.md",
+    "CDM_NubeDeConexiones_Drive/NUBE DE CONEXIONES CARLOS DE MIGUEL - copia/Emilio Larrodera.md",
+    "CDM_NubeDeConexiones_Drive/NUBE DE CONEXIONES CARLOS DE MIGUEL - copia/Eduardo Mangada.md",
+    "CDM_NubeDeConexiones_Drive/NUBE DE CONEXIONES CARLOS DE MIGUEL - copia",
+    "CDM_NubeDeConexiones_Drive",
+    "Nueva carpeta",
+    "NUBE DE CONEXIONES CARLOS DE MIGUEL - copia",
+    "Sin nombre",
+    "NUBE DE CONEXIONES CARLOS DE MIGUEL/1. Carlos de Miguel",
+    "NUBE DE CONEXIONES CARLOS DE MIGUEL/2. REVISTAS",
+    "NUBE DE CONEXIONES CARLOS DE MIGUEL/2. REVISTAS/3.1. REVISTA DE ARQUITECTURA",
+    "NUBE DE CONEXIONES CARLOS DE MIGUEL/Revistas.base",
+    "NUBE DE CONEXIONES CARLOS DE MIGUEL/Sin título.base",
+    "Sin título.canvas"
+  ]
+}
